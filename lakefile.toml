@@ -1,0 +1,23 @@
+name = "dulac"
+version = "0.1.0"
+defaultTargets = ["Dulac", "Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[require]]
+name = "jordan_pick"
+git = "https://github.com/rkirov/jordan_pick.git"
+rev = "7905cd4c75038b823a8204e5474996905dd50800"
+
+[[lean_lib]]
+name = "Dulac"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

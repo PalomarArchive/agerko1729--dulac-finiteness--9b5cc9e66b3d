@@ -1,0 +1,83 @@
+version: "v0.4"
+project:
+  name: "Dulac finiteness for planar polynomial vector fields"
+  description: >-
+    Every fixed planar polynomial vector field with real coefficients has
+    finitely many limit cycles. A limit cycle is the image of a nonconstant
+    periodic solution with an open neighbourhood containing no other such
+    orbit in its entirety. Distinct images are counted once. The result
+    allows arbitrary degrees and singularities and gives no uniform bound
+    as the field varies. It is the individual finiteness theorem of
+    Écalle and Ilyashenko in the polynomial case of Hilbert's sixteenth problem.
+  authors: ["Alex Gerko"]
+  responsible_maintainers: ["Alex Gerko"]
+  license: "0BSD"
+classification:
+  arxiv: ["math.DS"]
+  msc2020: ["34C07", "34C08", "34M30", "37C27"]
+sources:
+  - title: "Sur les cycles limites"
+    authors: ["Henri Dulac"]
+    id: "https://www.numdam.org/item/BSMF_1923__51__45_0/"
+    relationship: background
+    note: "The original claim of individual finiteness."
+  - title: "Finiteness theorems for limit cycles"
+    authors: ["Yu. S. Ilyashenko"]
+    location: "Translations of Mathematical Monographs 94, 1991"
+    relationship: background
+    note: "A classical proof of the theorem. The Lean argument is independent."
+  - title: "Introduction aux fonctions analysables et preuve constructive de la conjecture de Dulac"
+    authors: ["Jean Écalle"]
+    location: "Hermann, Paris, 1992"
+    relationship: background
+    note: "A classical proof of the theorem. The Lean argument is independent."
+  - title: "Unpublished manuscript on Dulac finiteness"
+    authors: ["Anonymous"]
+    type: paper
+    relationship: formalizes
+    location: "Theorem 1.1"
+    note: >-
+      Descriptive citation of an anonymous manuscript. The repository
+      formalizes its main conclusion with changes to the proof. The guides
+      give the correspondence by section.
+related_formalizations:
+  - id: "https://github.com/agerko1729/hilbert-16-quadratic"
+    relationship: adapts
+    note: >-
+      The analytic flow and trajectory code draws on the earlier FourCycles
+      development. The proof uses no bound for quadratic fields.
+  - id: "https://github.com/rkirov/jordan_pick/tree/7905cd4c75038b823a8204e5474996905dd50800"
+    relationship: builds-on
+    note: "Rado Kirov's proof of the Jordan curve theorem supplies planar separation."
+status:
+  scope: >-
+    The result applies to each single field in the real affine plane and
+    counts isolated images without multiplicity. It puts no restrictions
+    on the two polynomials. The project proves neither a degree-uniform
+    bound nor the analytic vector field variant.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+fidelity:
+  divergences: >-
+    The theorem and isolation convention are spelled out independently in
+    the Challenge. The proof develops its own local normalization and
+    polynomial resolution, uses the maximum principle for recovery and
+    local physical realizations of a common return word. It does not
+    formalize all auxiliary claims or examples in the manuscript.
+automation:
+  methods:
+    - method: agent
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Under the maintainer's direction, agents developed mathematical
+        arguments, produced the Lean implementation, assembled and tested
+        the module port, and prepared the metadata and proof guides.
+review:
+  status: "agent-reviewed"
+  reviewers: ["OpenAI Codex"]
+  notes: >-
+    The agents compared the statement and isolation convention with the
+    source, audited transitive axioms and replayed the main proof. No
+    independent human review or formalization priority is claimed.
+
