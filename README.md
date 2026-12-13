@@ -90,8 +90,12 @@ for the comparison and provenance.
 ## What is formalized
 
 The main theorem is the polynomial case of the classical finiteness
-theorem of Écalle and Ilyashenko. The proof guides use the section
-numbers of an unpublished manuscript on this problem.
+theorem of Écalle and Ilyashenko. The proof guides refer to a private
+219-page manuscript dated September 2026, Theorem 1.1 on page 3.
+Section numbers refer to that version alone. The draft has no public
+location. Readers without the PDF cannot independently confirm its
+contents or the correspondence described below. The Lean statement
+and proof can be checked without the manuscript.
 
 The proof follows the manuscript's reduction to nonoscillation of a
 finite composition of actual analytic passage maps. Several intermediate

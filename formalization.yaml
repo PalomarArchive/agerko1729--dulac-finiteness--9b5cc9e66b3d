@@ -31,15 +31,17 @@ sources:
     location: "Hermann, Paris, 1992"
     relationship: background
     note: "A classical proof of the theorem. The Lean argument is independent."
-  - title: "Unpublished manuscript on Dulac finiteness"
+  - title: "Anonymous manuscript on Dulac finiteness, September 2026 (descriptive title)"
     authors: ["Anonymous"]
     type: paper
     relationship: formalizes
-    location: "Theorem 1.1"
+    location: "Private September 2026 version, 219 pages, Theorem 1.1 on page 3"
     note: >-
-      Descriptive citation of an anonymous manuscript. The repository
-      formalizes its main conclusion with changes to the proof. The guides
-      give the correspondence by section.
+      This draft is unpublished and has no public location. Readers without this
+      PDF cannot independently confirm its contents or the correspondence
+      claimed in the proof guides. Section numbers refer to this version
+      alone. The citation uses a descriptive title for anonymity.
+      The project formalizes the main conclusion with changes to the proof.
 related_formalizations:
   - id: "https://github.com/agerko1729/hilbert-16-quadratic"
     relationship: adapts
