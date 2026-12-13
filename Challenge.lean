@@ -19,10 +19,14 @@ def orbit (P Q : MvPolynomial (Fin 2) ℝ) (S : Set (ℝ × ℝ)) : Prop :=
 /-- Each fixed polynomial vector field on the real plane has only finitely many
 isolated periodic orbits. Isolation requires a neighbourhood containing no
 other whole nonstationary periodic orbit. -/
-theorem finiteness (P Q : MvPolynomial (Fin 2) ℝ) :
+def Claim : Prop :=
+  ∀ P Q : MvPolynomial (Fin 2) ℝ,
     {S : Set (ℝ × ℝ) | orbit P Q S ∧
       ∃ U : Set (ℝ × ℝ), IsOpen U ∧ S ⊆ U ∧
-        ∀ S', orbit P Q S' → S' ⊆ U → S' = S}.Finite := by
+        ∀ S', orbit P Q S' → S' ⊆ U → S' = S}.Finite
+
+/-- Every real polynomial vector field in the plane has finitely many limit cycles. -/
+theorem finiteness : Claim := by
   sorry
 
 end Dulac.Palomar

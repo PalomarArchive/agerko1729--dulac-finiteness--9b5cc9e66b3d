@@ -80,8 +80,10 @@ containing the pinned Lean binaries.
 
 [Challenge.lean](Challenge.lean) states individual finiteness directly with
 mathlib definitions. Its single placeholder specifies the statement for
-Comparator. The proof in [Solution.lean](Solution.lean) imports the
-library and has no dependency on the Challenge. See
+Comparator. [Statement.lean](Statement.lean) reproduces the two definitions
+under exactly the imports of the Challenge. This keeps the implicit
+instance arguments identical. [Solution.lean](Solution.lean) imports
+that statement and the proof library. It has no dependency on the Challenge. See
 [comparator.json](comparator.json) and [formalization.yaml](formalization.yaml)
 for the comparison and provenance.
 
